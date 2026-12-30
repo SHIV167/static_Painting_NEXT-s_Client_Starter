@@ -1,0 +1,20 @@
+{
+  "results": [
+    {
+      "originalPath": "E:\\painting_static\\public\\artist-profile.webp",
+      "publicId": "art-gallery/artist-profile",
+      "cloudinaryUrl": "https://res.cloudinary.com/dj15ypnx8/image/upload/v1783708145/art-gallery/artist-profile.webp",
+      "success": true
+    },
+    {
+      "originalPath": "E:\\painting_static\\public\\logo-transparent.png",
+      "publicId": "art-gallery/logo-transparent",
+      "cloudinaryUrl": "https://res.cloudinary.com/dj15ypnx8/image/upload/v1783710797/art-gallery/logo-transparent.png",
+      "success": true
+    }
+  ],
+  "urlMapping": {
+    "E:\\painting_static\\public\\artist-profile.webp": "https://res.cloudinary.com/dj15ypnx8/image/upload/v1783708145/art-gallery/artist-profile.webp",
+    "E:\\painting_static\\public\\logo-transparent.png": "https://res.cloudinary.com/dj15ypnx8/image/upload/v1783710797/art-gallery/logo-transparent.png"
+  }
+}
